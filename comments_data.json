@@ -1,0 +1,30 @@
+[
+    {
+        "comment_id": "2718f052",
+        "isbn": "978700010000",
+        "username": "VECTOR",
+        "content": "好看",
+        "reply_to": null,
+        "likes": 0,
+        "timestamp": "2025-12-16 22:02:19"
+    },
+    {
+        "comment_id": "12f9770b",
+        "isbn": "978700010000",
+        "username": "VECTOR",
+        "content": "非常好看",
+        "reply_to": "2718f052",
+        "likes": 0,
+        "timestamp": "2025-12-16 22:02:34"
+    },
+    {
+        "comment_id": "3c9c1182",
+        "isbn": "978700010000",
+        "username": "VECTOR",
+        "content": "@VECTOR 好看",
+        "reply_to": "12f9770b",
+        "reply_to_user": "VECTOR",
+        "likes": 0,
+        "timestamp": "2025-12-16 22:30:19"
+    }
+]

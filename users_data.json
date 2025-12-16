@@ -1,0 +1,41 @@
+[
+    {
+        "username": "admin",
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "role": "admin",
+        "total_borrowed": 0,
+        "ban_until": null,
+        "history": [],
+        "favorites": []
+    },
+    {
+        "username": "VECTOR",
+        "password": "a03c32fcd351cba2d9738622b083bed022ef07793bd92b59faea0207653f371d",
+        "role": "user",
+        "total_borrowed": 2,
+        "ban_until": null,
+        "history": [],
+        "favorites": [
+            "978700010000",
+            "978700010003"
+        ],
+        "messages": [
+            {
+                "id": "081f88",
+                "content": "用户 VECTOR 在《电影镜头设计》评论区回复了你：好看...",
+                "type": "reply",
+                "time": "2025-12-16 22:30:19",
+                "read": true
+            }
+        ]
+    },
+    {
+        "username": "test1",
+        "password": "5f1059ff008c294b854f44e80bf29af7794725e7f798f92a30e82d80c4f0cf62",
+        "role": "user",
+        "total_borrowed": 0,
+        "ban_until": null,
+        "history": [],
+        "favorites": []
+    }
+]
